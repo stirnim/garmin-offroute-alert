@@ -1,10 +1,10 @@
 # About
 
-Off Route Alert - a Garmin [Connect IQ](https://developer.garmin.com/connect-iq/overview/) data field.
+Off Course Alert - a Garmin [Connect IQ](https://developer.garmin.com/connect-iq/overview/) data field.
 
 # Goal
 
-Off Route Alert warns you when you leave the course you are navigating.
+Off Course Alert warns you when you leave the course you are navigating.
 
 The data field shows the current off-course distance in meters or yards, depending on the distance unit configured on the watch. `--` means there is no value (e.g. no course loaded).
 

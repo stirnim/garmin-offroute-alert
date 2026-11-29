@@ -1,5 +1,5 @@
 <strings>
-    <string id="AppName">OffRouteAlert</string>
+    <string id="AppName">OffCourseAlert</string>
     <string id="labelMeters">OFF COURSE (m)</string>
     <string id="labelYards">OFF COURSE (yd)</string>
 

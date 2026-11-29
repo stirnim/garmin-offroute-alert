@@ -35,6 +35,10 @@ Note: settings can only be changed for apps installed from the Connect IQ store 
 
 This app implements a [SimpleDataField](https://developer.garmin.com/connect-iq/api-docs/Toybox/WatchUi/SimpleDataField.html). The layout and font size of the data field is handled automatically by Garmin. It reads `offCourseDistance` from [Activity.Info](https://developer.garmin.com/connect-iq/api-docs/Toybox/Activity/Info.html) and does not write anything to the FIT file.
 
+The screenshot below shows the Off Course Alert data field in the "1 Field" layout in the simulator for the Garmin Forerunner 965:
+
+![0](./screenshot/0.png)
+
 # Installation
 
 ## Side Loading

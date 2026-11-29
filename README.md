@@ -44,7 +44,7 @@ The screenshot below shows the Off Course Alert data field in the "4 Fields" lay
 
 ## Side Loading
 
-You can build it for your watch yourself and install it using [App Side Loading](https://developer.garmin.com/connect-iq/programmers-guide/getting-started). Copy the compiled binary to the USB mounted Garmin watch into the directory `GARMIN/Apps`. On macos you can use [Android File Transfer](https://www.android.com/filetransfer/) as macos lacks good MTP (Media Transfer Protocol) support.
+You can build it for your watch yourself and install it using [App Side Loading](https://developer.garmin.com/connect-iq/programmers-guide/getting-started). Copy the compiled binary to the USB mounted Garmin watch into the directory `GARMIN/Apps`. On macOS you can use [OpenMTP](https://openmtp.ganeshrvel.com/), as macOS lacks good MTP (Media Transfer Protocol) support.
 
 Or use the latest pre-built [binary](./build/OffRouteAlert.prg) for Garmin Forerunner 965.
 

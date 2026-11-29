@@ -36,7 +36,7 @@ This app implements a [SimpleDataField](https://developer.garmin.com/connect-iq/
 
 Debug builds write one CSV line per second (time, timer state, GPS accuracy, elapsed distance, off-course distance, internal state) using `System.println`. On a watch with a side loaded debug build, create an empty file `GARMIN/APPS/LOGS/OffRouteAlert.TXT` to capture it. Release builds (`monkeyc -r`) leave the logging out.
 
-The screenshot below shows the Off Course Alert data field in the "1 Field" layout in the simulator for the Garmin Forerunner 965:
+The screenshot below shows the Off Course Alert data field in the "4 Fields" layout in the simulator for the Garmin Forerunner 965:
 
 ![0](./screenshot/0.png)
 

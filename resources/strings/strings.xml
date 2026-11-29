@@ -5,9 +5,7 @@
 
     <!-- Settings (Connect IQ app / Garmin Express) -->
     <string id="alertDistanceTitle">Alert distance (m)</string>
-    <string id="alertDistancePrompt">Alert when farther than this from the course</string>
-    <string id="backOnCourseDistanceTitle">Back on course distance (m)</string>
-    <string id="backOnCourseDistancePrompt">Closer than this counts as back on course and resets the alert. Should be lower than the alert distance.</string>
+    <string id="alertDistancePrompt">Alert when farther than this from the course (at least 20 m)</string>
     <string id="vibrationEnabledTitle">Vibration</string>
     <string id="vibrationDurationTitle">Vibration duration (s)</string>
     <string id="vibrationDurationPrompt">How long the watch vibrates when the alert starts</string>

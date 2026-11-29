@@ -1,0 +1,9 @@
+<properties>
+    <!-- Defaults. Users can change them in the Connect IQ app / Garmin Express. -->
+    <property id="alertDistanceMeters" type="number">25</property>
+    <property id="backOnCourseDistanceMeters" type="number">20</property>
+    <property id="vibrationDurationSeconds" type="number">5</property>
+    <property id="vibrationEnabled" type="boolean">true</property>
+    <property id="toneEnabled" type="boolean">true</property>
+    <property id="waitUntilOnCourse" type="boolean">true</property>
+</properties>

@@ -1,0 +1,20 @@
+<settings>
+    <setting propertyKey="@Properties.alertDistanceMeters" title="@Strings.alertDistanceTitle" prompt="@Strings.alertDistancePrompt">
+        <settingConfig type="numeric" min="5" max="1000" required="true" />
+    </setting>
+    <setting propertyKey="@Properties.backOnCourseDistanceMeters" title="@Strings.backOnCourseDistanceTitle" prompt="@Strings.backOnCourseDistancePrompt">
+        <settingConfig type="numeric" min="0" max="1000" required="true" />
+    </setting>
+    <setting propertyKey="@Properties.vibrationEnabled" title="@Strings.vibrationEnabledTitle">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.vibrationDurationSeconds" title="@Strings.vibrationDurationTitle" prompt="@Strings.vibrationDurationPrompt">
+        <settingConfig type="numeric" min="1" max="30" required="true" />
+    </setting>
+    <setting propertyKey="@Properties.toneEnabled" title="@Strings.toneEnabledTitle">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.waitUntilOnCourse" title="@Strings.waitUntilOnCourseTitle">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

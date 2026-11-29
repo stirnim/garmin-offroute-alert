@@ -1,0 +1,48 @@
+# About
+
+Off Route Alert - a Garmin [Connect IQ](https://developer.garmin.com/connect-iq/overview/) data field.
+
+# Goal
+
+Off Route Alert warns you when you leave the course you are navigating.
+
+The data field shows the current off-course distance in meters or yards, depending on the distance unit configured on the watch. `--` means there is no value (e.g. no course loaded).
+
+While the activity timer is running, the watch plays an alert tone once and vibrates for 5 seconds when you are more than 25 m off course. Once you are back within 20 m of the course, the alert is reset and will fire again the next time you leave the course.
+
+As you usually start an activity somewhere off the route, there is no alert until you have been on course (within 20 m) at least once.
+
+The tone and the vibration are only used if the device supports them and alert tones / vibration are enabled in the watch settings.
+
+# Settings
+
+The alert can be configured in the Connect IQ app or Garmin Express:
+
+| Setting | Default | Description |
+| --- | --- | --- |
+| Alert distance (m) | 25 | Alert when farther than this from the course |
+| Back on course distance (m) | 20 | Closer than this counts as back on course and resets the alert. If set higher than the alert distance, the alert distance is used. |
+| Vibration | on | Vibrate when the alert starts |
+| Vibration duration (s) | 5 | How long the watch vibrates (one pulse per second) |
+| Alert tone (once at start) | on | Play a single tone when the alert starts |
+| No alert until on course once | on | Ignore the alert distance until you have been within the back on course distance at least once |
+
+The distances are always in meters, also if the watch is set to statute units.
+
+Note: settings can only be changed for apps installed from the Connect IQ store (including beta apps). Side loaded apps use the defaults.
+
+# Implementation
+
+This app implements a [SimpleDataField](https://developer.garmin.com/connect-iq/api-docs/Toybox/WatchUi/SimpleDataField.html). The layout and font size of the data field is handled automatically by Garmin. It reads `offCourseDistance` from [Activity.Info](https://developer.garmin.com/connect-iq/api-docs/Toybox/Activity/Info.html) and does not write anything to the FIT file.
+
+# Installation
+
+## Side Loading
+
+You can build it for your watch yourself and install it using [App Side Loading](https://developer.garmin.com/connect-iq/programmers-guide/getting-started). Copy the compiled binary to the USB mounted Garmin watch into the directory `GARMIN/Apps`. On macos you can use [Android File Transfer](https://www.android.com/filetransfer/) as macos lacks good MTP (Media Transfer Protocol) support.
+
+Or use the latest pre-built [binary](./build/OffRouteAlert.prg) for Garmin Forerunner 965.
+
+# Version History
+
+- 2026-11-29, Initial version (0.0.0)

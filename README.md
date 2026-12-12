@@ -51,3 +51,4 @@ Or use the latest pre-built [binary](./build/OffRouteAlert.prg) for Garmin Forer
 # Version History
 
 - 2026-11-29, Initial version (0.0.0)
+- 2026-12-12, Fix alert at activity start, require alert distance of at least 20 m, release builds without logging (0.0.1)
